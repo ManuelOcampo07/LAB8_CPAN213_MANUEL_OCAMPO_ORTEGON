@@ -1,0 +1,11 @@
+Repository URL: https://github.com/ManuelOcampo07/LAB8_CPAN213_MANUEL_OCAMPO_ORTEGON
+Student Name: Manuel Ocampo Ortegon
+Student ID: N01707308
+Lab: CPAN 213 - Lab 6
+Date: November 12, 2025
+Navigation Features Implemented:
+- Stack Navigator with 3 screens (Home, Details, Profile)
+- Tab Navigator with 3 tabs
+- Parameter passing between screens
+- Custom header styling
+- Navigation actions (navigate, goBack, setParams)
